@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG: giving a model your documents · How AI Works</title>
+<meta name="description" content="Retrieval-augmented generation without the jargon. Chapter 9 of How AI works, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/rag/">
+<meta property="og:title" content="RAG: giving a model your documents · How AI Works">
+<meta property="og:description" content="Retrieval-augmented generation without the jargon. Chapter 9 of How AI works, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/rag/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/rag.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>How AI works · Chapter 9</p><h1>RAG: giving a model your documents</h1><p>Retrieval-augmented generation without the jargon.</p><h2>The problem</h2><p>A model knows what was in its training data up to its cut-off date. It has never seen your company handbook, last week’s sales figures or your inbox.</p><p>Ask anyway and it may produce a confident guess.</p><h2>Step 1: index the documents once</h2><p>Your documents are cut into short <b class="t">chunks</b>, a paragraph or so each. Every chunk is turned into an embedding, its coordinates on the map of meaning, and stored in a search index (often called a vector database).</p><h2>Step 2: retrieve at question time</h2><p>When a question arrives it is embedded too. The index returns the chunks whose coordinates are closest, meaning the passages most likely to be relevant, even if they use different words.</p><h2>Step 3: put them in the prompt</h2><p>Those chunks are pasted into the context window above the question, with an instruction like “answer using only these sources”. The model then writes an answer and can point to where each fact came from.</p><p class="key">Retrieval + Augmenting the prompt + Generation = RAG.</p><h2>Try it</h2><p>Pick a question. See which chunks score highest, and how the answer cites them.</p><p>The model has learned nothing. It read two paragraphs just before answering.</p><h2>RAG or fine-tuning?</h2><p><b>RAG</b> hands the model facts at question time. Update a document and the next answer changes. Access can follow each person’s permissions.</p><p><b>Fine-tuning</b> changes the dials. It is better for teaching a style or a skill than for facts that keep changing.</p><p>Most company “chat with our documents” tools are RAG.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> In RAG, how does the model “know” your company policy?</p><p><b>Remember:</b> RAG finds the relevant passages in your documents and puts them in the prompt. The knowledge stays in the documents, not in the model.</p><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"rag",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

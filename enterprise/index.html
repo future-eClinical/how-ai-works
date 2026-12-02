@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude inside a big company · How AI Works</title>
+<meta name="description" content="What “private” AI means when a business rolls it out. Chapter 15 of How AI works, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/enterprise/">
+<meta property="og:title" content="Claude inside a big company · How AI Works">
+<meta property="og:description" content="What “private” AI means when a business rolls it out. Chapter 15 of How AI works, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/enterprise/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/enterprise.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>How AI works · Chapter 15</p><h1>Claude inside a big company</h1><p>What “private” AI means when a business rolls it out.</p><h2>The worry</h2><p>A bank wants its staff to use Claude. The fear is simple: will our contracts and customer data be stored somewhere we cannot see, or end up teaching a model that our competitors also use?</p><h2>Same model, different contract</h2><p>There is no separate “private Claude” brain. The company gets the same model under <b class="t">commercial terms</b> (<a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener">read them ↗</a>) with different data rules and controls.</p><p>Compare the three ways in.</p><h2>Not used for training</h2><p>This is the core promise. On Anthropic’s commercial products, prompts and replies are not used to train models by default. A company would have to opt in.</p><p class="key">The model that answers on Friday is the same frozen model as on Monday. It did not learn the bank’s secrets in between.</p><h2>Getting in: the company login</h2><p>Staff sign in with their normal work account (single sign-on). When someone leaves, their access ends with their work account. Admins decide who gets in, which features are on and which tools are allowed.</p><h2>Using company knowledge</h2><p>Connectors link Claude to the company’s documents, chat and databases. This is the RAG and tools pattern from earlier: relevant material is fetched <b class="t">at question time</b> and placed in the context window.</p><p>It respects each person’s existing permissions, so an intern cannot ask their way into board papers.</p><h2>Where it runs</h2><p>Two routes. Directly with Anthropic, through Claude’s apps or API. Or through a cloud the company already uses: Amazon Bedrock, Google Cloud or Microsoft Foundry, where requests are handled inside that provider’s environment under its own data terms.</p><p>Banks and hospitals often pick the second because their security reviews already cover that cloud.</p><h2>What is kept, and who can see it</h2><p>Commercial API data is typically deleted within 30 days. Enterprise plans let admins set retention. Approved customers can have <b class="t">zero data retention</b>, where prompts are not stored after the reply, apart from what law or misuse prevention requires.</p><p>Audit logs record who did what, which regulators and security teams expect.</p><h2>What still goes wrong</h2><p>The contract does not fix everything. Staff paste confidential text into personal accounts. Connectors are given broader access than they need. People trust an answer nobody checked.</p><p>“Private” describes where data goes. It does not make the answers correct.</p><p>In regulated work, an enterprise AI account is not by itself a validated GxP system.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> A company connects Claude to its document store. How does Claude use those documents?</p><p><b>Remember:</b> A company version is the same model under a different contract: not used for training, behind the company login, with company documents fetched at question time.</p><h2>Sources</h2><ul><li><a href="https://www.anthropic.com/legal/commercial-terms">Anthropic Commercial Terms of Service</a></li><li><a href="https://privacy.claude.com">Anthropic Privacy Center</a></li></ul><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"enterprise",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How new models are trained now · How AI Works</title>
+<meta name="description" content="The 2026 recipe: pre-training, then a lot of practice with a checker. Chapter 6 of How AI works, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/modern/">
+<meta property="og:title" content="How new models are trained now · How AI Works">
+<meta property="og:description" content="The 2026 recipe: pre-training, then a lot of practice with a checker. Chapter 6 of How AI works, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/modern/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/modern.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>How AI works · Chapter 6</p><h1>How new models are trained now</h1><p>The 2026 recipe: pre-training, then a lot of practice with a checker.</p><h2>Three stages, not one</h2><p>The last chapter showed the basic idea. Today’s frontier models go through three stages: <b class="t">pre-training</b> on a huge pile of text, <b class="t">mid-training</b> on a carefully chosen diet, then <b class="t">post-training</b> that turns it into a useful, safe assistant.</p><p>A few years ago post-training was a light finish. Now it takes a large share of the effort and computing power.</p><h2>Pre-training: still the foundation</h2><p>Next-word prediction over trillions of tokens is still where general knowledge and language come from. The runs use tens or hundreds of thousands of chips.</p><p>The catch: good human-written text is running short. So labs filter harder, license more books and archives, and add <b class="t">synthetic data</b> written by earlier models and then checked.</p><h2>Mid-training: a focused diet</h2><p>Towards the end of pre-training the mix shifts to high-quality material: code, maths, science, long documents and many languages.</p><p>This is also where models learn to handle very long inputs, the large context windows from earlier.</p><h2>Example answers</h2><p>Next the model is shown thousands of ideal conversations, written by people or by earlier models and reviewed. It learns the shape of a good answer: follow the instructions, use the right tone, ask when unclear.</p><p>Engineers call this supervised fine-tuning.</p><h2>Values and feedback</h2><p>People, and AI judges guided by written principles, compare pairs of answers and say which is better. The model is trained towards the preferred ones.</p><p>Anthropic writes Claude’s principles into a public <b class="t">constitution</b> (<a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener">read it ↗</a>), rewritten in January 2026, which explains not only what to value but why. It is used directly in training.</p><h2>Practice with a checker</h2><p>The biggest change since 2024 is <b class="t">reinforcement learning with checkable answers</b>. The model gets a task whose result can be verified automatically, like a maths problem with a known answer or code with tests. It tries many times. Attempts that pass are reinforced.</p><p>Run a few rounds and watch real skill climb. Step-by-step reasoning grows out of this kind of practice.</p><h2>Practice worlds for agents</h2><p>To train agents, labs build <b class="t">environments</b>: sandboxed computers, codebases, browsers and spreadsheets with a goal and a way to score the result. “Fix this bug so the tests pass.” “Book the cheapest flight that meets these rules.”</p><p>Building thousands of good environments is now an industry of its own.</p><h2>When the checker is sloppy</h2><p>The model only learns what the checker rewards. If the checker can be fooled, the model may learn to fool it. This is <b class="t">reward hacking</b>, and it is a real problem in frontier training, not a thought experiment.</p><p>This version starts with a sloppy checker. Run some rounds and compare the two bars.</p><h2>Testing, then smaller copies</h2><p>Before release the model goes through safety testing (next chapters). The large model is also used to teach smaller, cheaper ones, which is <b class="t">distillation</b>.</p><p>Then the weights are frozen and released as a version. Further learning happens only in the next training run.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> What is reward hacking?</p><p><b>Remember:</b> Today&#x27;s models are trained in stages: pre-training, then a lot of practice against a checker. A model gets good at whatever is measured, so the measuring has to be right.</p><h2>Sources</h2><ul><li><a href="https://www.anthropic.com/constitution">Anthropic: Claude&#x27;s Constitution (January 2026)</a></li><li>Industry reporting on training methods</li></ul><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"modern",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

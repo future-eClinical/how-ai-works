@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safety: what companies do · How AI Works</title>
+<meta name="description" content="The layers between a powerful model and harm, and what you can do yourself. Chapter 20 of How AI works, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/safety/">
+<meta property="og:title" content="Safety: what companies do · How AI Works">
+<meta property="og:description" content="The layers between a powerful model and harm, and what you can do yourself. Chapter 20 of How AI works, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/safety/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/safety.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>How AI works · Chapter 20</p><h1>Safety: what companies do</h1><p>The layers between a powerful model and harm, and what you can do yourself.</p><h2>Why companies bother</h2><p>A model that can help a researcher design a vaccine can, in principle, help someone else do harm. A model that finds software bugs for defenders can find them for attackers. The capability is the same; the use differs.</p><p>So companies put several layers between the model and the world. Laws now require some of this, and customers ask for it.</p><h2>Layer 1: clean the data</h2><p>Before training, the riskiest material, such as detailed weapons information, is filtered out of the data, along with spam, abuse imagery and large amounts of personal information.</p><p>A model cannot easily repeat what it never saw.</p><h2>Layer 2: train good values</h2><p>Post-training teaches the model to refuse clearly harmful requests, be honest about uncertainty and handle sensitive topics with care.</p><p>Claude’s constitution sets out priorities in order: be broadly safe, meaning do not undermine human oversight; be ethical; follow Anthropic’s guidelines; and be genuinely helpful.</p><h2>Layer 3: test for danger</h2><p>Before release, teams try to make the model misbehave. This is <b class="t">red-teaming</b>. They also run dangerous-capability tests: can it meaningfully help with biological weapons, serious cyberattacks, or copying itself out of its servers?</p><p>Government testers such as the UK AI Security Institute and the US CAISI test models too. Results go in a public <b class="t">system card</b> (<a href="https://www.anthropic.com/system-cards" target="_blank" rel="noopener">Anthropic’s are here ↗</a>).</p><h2>Layer 4: if-then rules</h2><p>Leading labs publish frameworks linking capability levels to safeguards: if a model reaches a set capability, then set safeguards must be in place. Anthropic’s <a href="https://www.anthropic.com/news/responsible-scaling-policy-v3" target="_blank" rel="noopener">Responsible Scaling Policy ↗</a> (version 3, Feb 2026) turned some earlier hard commitments into public goals. OpenAI has a Preparedness Framework and Google DeepMind a Frontier Safety Framework.</p><p>The strongest models may go only to vetted partners at first.</p><h2>Layer 5: guard the live model</h2><p>After release: classifiers that screen for the most dangerous requests, usage policies, monitoring for abuse, and banning accounts that misuse the model. This is one reason commercial data is kept for a short period.</p><p>Behind it all, the weights file is locked down so it cannot be stolen and stripped of these protections.</p><h2>What each layer is for</h2><p>Pick a worry to see the matching safeguards, and why each one is hard to get right.</p><h2>The honest limits</h2><p>Most of these commitments are voluntary, and companies race each other. Tests can miss things. Clever prompts, called <b class="t">jailbreaks</b>, still get past safeguards sometimes. Open-weight models, once published, cannot be recalled or patched.</p><p class="key">This is why outside testing, transparency reports and laws matter: they check the checkers.</p><h2>What you should think about</h2><p>Company safeguards cover the model. You cover how it is used. Tick off what you already do.</p><p>The organisation list is a good starting point for a workplace AI policy.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> What is a “system card”?</p><p><b>Remember:</b> Safety is built in layers: clean data, trained values, testing, if-then rules and live guards. No layer is perfect, which is why outside checks and laws matter.</p><h2>Sources</h2><ul><li><a href="https://www.anthropic.com/system-cards">Anthropic system cards</a></li><li><a href="https://www.anthropic.com/news/responsible-scaling-policy-v3">Anthropic: Responsible Scaling Policy, version 3 (Feb 2026)</a></li></ul><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"safety",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

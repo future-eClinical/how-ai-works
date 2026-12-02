@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts that build better tools · How AI Works</title>
+<meta name="description" content="What experienced builders put in the request, and the follow-ups they use. Chapter 3 of Build HTML tools, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/tools-patterns/">
+<meta property="og:title" content="Prompts that build better tools · How AI Works">
+<meta property="og:description" content="What experienced builders put in the request, and the follow-ups they use. Chapter 3 of Build HTML tools, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/tools-patterns/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/tools-patterns.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>Build HTML tools · Chapter 3</p><h1>Prompts that build better tools</h1><p>What experienced builders put in the request, and the follow-ups they use.</p><h2>Name the data first</h2><p>Every tool is built around its data. List each field, what kind of thing it holds, and the values it may take:</p><p class="eg">Each row is one document: Site (short text), Document (text), Due date (date), Status (one of: Missing, Received, QC done, Filed).</p><p>If you leave this out, the AI invents the fields, and you spend three rounds correcting them.</p><h2>Write behaviour as rules</h2><p>"Highlight late documents" leaves the AI to decide what late means. Write it as a rule you could test:</p><p class="eg">A row is overdue when its due date is before today and its status is not Filed. Overdue rows are shaded red and also say "Overdue" in words.</p><p>Each rule becomes a test later: make one row that should be overdue and one that should not, and check both.</p><h2>Ask for the boring essentials</h2><p>These are what separate a demo from something you can use for months. Ask for them in the first request:</p><ul class="tightl"><li><b>Saving:</b> "Save what I enter in the browser so it is still there tomorrow."</li><li><b>A backup:</b> "Add Export and Import buttons." Browser storage belongs to one browser on one computer, and clearing your history can wipe it.</li><li><b>Bad input:</b> "If a box is empty or a date is wrong, tell me in plain words."</li><li><b>A version:</b> "Show a version number and date next to the title."</li><li><b>Reading:</b> "Readable on a laptop and a phone, and usable with the keyboard."</li></ul><h2>Have it plan before it builds</h2><p>For anything bigger than a calculator, add one line:</p><p class="eg">Before you write any code, list what you are going to build, and ask me up to five questions about anything unclear.</p><p>You catch misunderstandings while they are one sentence long. Correct the plan, then say "Go ahead".</p><p>When it is built, ask: "Give me a checklist of things to test." Then test them yourself.</p><h2>Follow-ups that work</h2><p>After the first version, most of the work is follow-up requests. The good ones change one thing and protect the rest.</p><p>Pick a situation and copy the wording. Replace the parts in [square brackets].</p><h2>Getting the file onto your computer</h2><p>Many AI apps show the tool running beside the chat and let you download it as an .html file. Double-click the file and it opens in your browser.</p><p>If you only get code, copy all of it into a plain text editor such as Notepad, save it with a name ending in <b>.html</b>, and open that.</p><p>Name each version you keep, for example <b>tracker-v1.2-2026-12-01.html</b>, and keep the request that produced it. Together they are your record of what changed and why.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> Which request will give the most reliable result?</p><p><b>Remember:</b> Name the data, write behaviour as rules you can test, ask for saving and a backup, and have the AI plan before it builds.</p><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"tools-patterns",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

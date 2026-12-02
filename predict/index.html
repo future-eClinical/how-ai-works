@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting the next word · How AI Works</title>
+<meta name="description" content="The single trick behind every chatbot answer. Chapter 4 of How AI works, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/predict/">
+<meta property="og:title" content="Predicting the next word · How AI Works">
+<meta property="og:description" content="The single trick behind every chatbot answer. Chapter 4 of How AI works, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/predict/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/predict.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>How AI works · Chapter 4</p><h1>Predicting the next word</h1><p>The single trick behind every chatbot answer.</p><h2>An LLM does one thing</h2><p>Give a language model some text and it produces a score for <b class="t">every token in its vocabulary</b>: how likely each one is to come next.</p><p>It does not look anything up. It computes those probabilities from its parameters.</p><h2>Then it picks one</h2><p>Press “Pick a word” a few times. The likeliest word wins most often, but not always.</p><p><b class="t">Temperature</b> controls how adventurous the pick is. Low: nearly always the top choice. High: surprising, sometimes silly.</p><h2>And goes round again</h2><p>The chosen token is added to the text, and the whole thing goes back in to choose the next one. Hundreds of loops later you have a paragraph.</p><p>That is why answers appear word by word. They are being produced word by word.</p><h2>Why this is more than autocomplete</h2><p>To predict the next word of a physics answer well, a model has to pick up some physics. To continue a proof, some logic. Prediction at this scale forces it to learn a great deal about the world described in text.</p><p class="key">It also explains its worst habit: it produces what is <i>plausible</i>, which is not always what is <i>true</i>.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> You ask the same question twice and get two different answers. Why?</p><p><b>Remember:</b> An LLM predicts the next token, picks one and repeats. That makes it fluent, and it means an answer is what is plausible, which is not always what is true.</p><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"predict",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

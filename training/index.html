@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How data trains a model · How AI Works</title>
+<meta name="description" content="From a pile of text to a finished model, step by step. Chapter 5 of How AI works, a free interactive guide.">
+<link rel="canonical" href="https://future-eclinical.github.io/how-ai-works/training/">
+<meta property="og:title" content="How data trains a model · How AI Works">
+<meta property="og:description" content="From a pile of text to a finished model, step by step. Chapter 5 of How AI works, a free interactive guide.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://future-eclinical.github.io/how-ai-works/training/">
+<meta property="og:site_name" content="How AI Works">
+<meta property="og:image" content="https://future-eclinical.github.io/how-ai-works/og/training.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1b1b'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M16 12.5l1.2 2.3 2.3 1.2-2.3 1.2-1.2 2.3-1.2-2.3-2.3-1.2 2.3-1.2z' fill='white'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('haw-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="wrap">
+  <header class="top">
+    <div class="bwrap"><a class="brand" href="../" id="home-link"><i aria-hidden="true"></i>How <span>AI</span> Works</a><button class="upd linkbtn" id="site-upd" type="button" data-news title="See what's new"></button></div>
+    <nav class="tabs" aria-label="Sections"><a href="../" id="tab-ai">How AI works</a><a href="../tools/" id="tab-tools">Build HTML tools</a></nav>
+    <div class="hright"><div class="crumb" id="crumb">One diagram at a time</div><button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
+  </header>
+  <main id="app" tabindex="-1"><div class="static"><p>How AI works · Chapter 5</p><h1>How data trains a model</h1><p>From a pile of text to a finished model, step by step.</p><h2>Step 1: collect a mountain of text</h2><p>Training data comes from public web pages, books, code, licensed archives and data written by paid contractors. Some companies also use user conversations where their terms allow it.</p><p>It is filtered first: duplicates, spam and unwanted material are removed.</p><h2>Step 2: hide the next word and guess</h2><p>Take a sentence from the data. Show the model the start and ask for the next token. At first its dials are random, so its guess is rubbish.</p><p>The data itself supplies the right answer, so no human has to label anything. This is called <b class="t">pre-training</b>.</p><h2>Step 3: nudge the dials</h2><p>The gap between the guess and the real next word is the <b class="t">error</b> (engineers say “loss”). Maths works out which way to turn each dial to shrink it a little.</p><p>Press the button and watch “blue” rise as the error falls.</p><h2>Step 4: repeat trillions of times</h2><p>Do that across trillions of tokens, on thousands of specialised chips, for weeks or months. Grammar comes first, then facts, then style, reasoning patterns and code.</p><p>This stage costs the most money and the most electricity.</p><h2>What the model keeps</h2><p>The finished model is a file of numbers. It is <b class="t">not a database</b> of its training text and cannot look a document up. It holds patterns, though heavily repeated passages can sometimes be reproduced.</p><p class="key">It also stops learning. Anything after its training cut-off date is unknown to it unless you tell it.</p><h2>Step 5: teach it to be an assistant</h2><p>A raw pre-trained model just continues text. <b class="t">Fine-tuning</b> trains it further on example conversations so it answers questions, follows instructions and declines harmful requests.</p><p>People rate its answers, and those ratings steer more training. Then it is tested and released.</p><h2>Does chatting train it?</h2><p>Not live. Your conversation does not change the model while you talk. The weights are frozen once released.</p><p>Whether your chats are <i>saved and used in a future training run</i> is a policy question that depends on the product and your settings. The chapters on versions and on companies cover that.</p><h2>Check yourself</h2><p>One question.</p><p><b>Question:</b> During pre-training, where does the “right answer” come from?</p><p><b>Remember:</b> Training hides the next word, lets the model guess and nudges the dials, trillions of times. Then it stops: the model knows nothing after its cut-off date unless you tell it.</p><p><a href="../">All chapters</a></p><noscript><p><b>This guide is interactive and needs JavaScript.</b> The text of every chapter is still readable below.</p></noscript></div></main>
+</div>
+<script>window.SITE={page:"training",root:"../"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
