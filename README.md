@@ -4,7 +4,7 @@ A free, interactive guide for complete beginners: how AI and large language mode
 
 Live site: https://future-eclinical.github.io/how-ai-works/
 
-Version 1.2, last updated 14 December 2026. 25 chapters on how AI works, 5 on building tools, a final quiz and an About page with sources.
+Version 1.3, last updated 20 December 2026. 25 chapters on how AI works, 5 on building tools, 1 story in the news, a final quiz and an About page with sources.
 
 ## What is in this repository
 
